@@ -5,3 +5,4 @@ Short notes on real things I learned or fixed, in English and Spanish. / Notas c
 ## Tools / Herramientas
 
 - [Metricool RSS autolists: why they were posting old news](tools/metricool-rss-autolists.md)
+- [Adding analytics to a GitHub Pages site with the Metricool tracker](tools/metricool-tracker-github-pages.md)
